@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">hello toast</string>
+    <string name="happy_birthday">happy birthday</string>
+    <string name="toast">TOAST</string>
+    <string name="count">Count</string>
+    <string name="count_value">0</string>
+    <string name="Count">Count</string>
+    <string name="Toast">Toast</string>
+    <string name="Zero">Zero</string>
+    <string name="Hello_Constraint">Hello Constraint</string>
+</resources>
